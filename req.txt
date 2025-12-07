@@ -1,0 +1,9 @@
+langchain
+pinecone
+langchain-community
+ollama
+python-docx
+streamlit
+
+numpy
+pypandoc
